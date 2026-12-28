@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk.Razor">
 
   <PropertyGroup>
-    <TargetFramework>net7.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
 	<Description>Blazor wrapper for https://github.com/ailon/markerjs2</Description>
 	<PackageProjectUrl>https://github.com/Tailslide/BlazorMarker</PackageProjectUrl>
 	<Authors>Greg Pringle</Authors>
@@ -24,7 +24,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="7.0.2" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="10.0.16" />
   </ItemGroup>
 	<Target Name="PreBuild" BeforeTargets="PreBuildEvent">
 		<Exec Command="cd JsLib&#xD;&#xA;npm install&#xD;&#xA;cd ..&#xD;&#xA;" />
